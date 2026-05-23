@@ -1,0 +1,49 @@
+<div class="page-header">
+  <h2>Dashboard</h2>
+  <span class="subtitle">Welcome back! Here's what's happening.</span>
+</div>
+
+<!-- Loading state -->
+<div class="loading-state" *ngIf="loading()">
+  <div class="spinner"></div>
+  <p>Loading dashboard...</p>
+</div>
+
+<ng-container *ngIf="!loading() && stats()">
+
+  <!-- Stat cards -->
+  <div class="stat-grid">
+    <div class="stat-card" *ngFor="let card of statCards()">
+      <div class="stat-icon" [style.color]="card.color">{{ card.icon }}</div>
+      <div class="stat-body">
+        <div class="stat-label">{{ card.label }}</div>
+        <div class="stat-value" [style.color]="card.color">{{ card.value }}</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Charts -->
+  <div class="charts-grid">
+    <div class="chart-card">
+      <h3>Tasks by Status</h3>
+      <div class="chart-wrap">
+        <canvas #statusChart></canvas>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <h3>Tasks by Priority</h3>
+      <div class="chart-wrap">
+        <canvas #priorityChart></canvas>
+      </div>
+    </div>
+
+    <div class="chart-card wide">
+      <h3>Project Progress</h3>
+      <div class="chart-wrap">
+        <canvas #progressChart></canvas>
+      </div>
+    </div>
+  </div>
+
+</ng-container>

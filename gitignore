@@ -1,0 +1,19 @@
+# ── .NET Backend ──────────────────────────────────────────────────────────────
+backend/TaskFlowPro.API/bin/
+backend/TaskFlowPro.API/obj/
+backend/TaskFlowPro.API/appsettings.Development.json
+*.user
+*.suo
+.vs/
+
+# ── Angular Frontend ──────────────────────────────────────────────────────────
+frontend/taskflow-ui/node_modules/
+frontend/taskflow-ui/dist/
+frontend/taskflow-ui/.angular/
+
+# ── General ───────────────────────────────────────────────────────────────────
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,42 @@
+<div class="app-layout" *ngIf="isLoggedIn(); else authView">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <span class="brand-icon">TF</span>
+      <span class="brand-text">TaskFlow Pro</span>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a routerLink="/dashboard" routerLinkActive="active" class="nav-item">
+        <span class="nav-icon">&#9632;</span>
+        Dashboard
+      </a>
+      <a routerLink="/projects" routerLinkActive="active" class="nav-item">
+        <span class="nav-icon">&#9633;</span>
+        Projects
+      </a>
+      <a routerLink="/tasks" routerLinkActive="active" class="nav-item">
+        <span class="nav-icon">&#10003;</span>
+        Tasks
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-info">
+        <div class="user-avatar">{{ userInitials() }}</div>
+        <div class="user-details">
+          <div class="user-name">{{ user()?.fullName }}</div>
+          <div class="user-role">{{ user()?.role }}</div>
+        </div>
+      </div>
+      <button class="btn-logout" (click)="logout()">Logout</button>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <router-outlet />
+  </main>
+</div>
+
+<ng-template #authView>
+  <router-outlet />
+</ng-template>
