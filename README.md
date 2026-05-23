@@ -1,4 +1,4 @@
-# TaskFlow Pro
+# DevTrack
 
 A full-stack Task & Project Management System built with **ASP.NET Core 8**, **Angular 17**, and **SQL Server**.
 
@@ -234,7 +234,7 @@ az staticwebapp create --name taskflow-ui --resource-group taskflow-rg \
 
 ---
 
-## Resume Talking Points
+## Important Points
 
 - Designed and built a full-stack project management system using **ASP.NET Core 8 Web API** and **Angular 17** with standalone components and signals
 - Implemented **JWT authentication** with role-based access control (Admin / Manager / Member) using ASP.NET Core Identity middleware
